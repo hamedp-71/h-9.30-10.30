@@ -1,0 +1,754 @@
+mixed-port: 7890
+socks-port: 7891
+redir-port: 7892
+allow-lan: false
+ipv6: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  use-hosts: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  fake-ip-filter:
+    - "*.lan"
+    - stun.*.*.*
+    - stun.*.*
+    - time.windows.com
+    - time.nist.gov
+    - time.apple.com
+    - time.asia.apple.com
+    - "*.openwrt.pool.ntp.org"
+    - pool.ntp.org
+    - ntp.ubuntu.com
+    - time1.apple.com
+    - time2.apple.com
+    - time3.apple.com
+    - time4.apple.com
+    - time5.apple.com
+    - time6.apple.com
+    - time7.apple.com
+    - time1.google.com
+    - time2.google.com
+    - time3.google.com
+    - time4.google.com
+    - api.joox.com
+    - joox.com
+    - "*.xiami.com"
+    - "*.msftconnecttest.com"
+    - "*.msftncsi.com"
+    - +.xboxlive.com
+    - "*.*.stun.playstation.net"
+    - xbox.*.*.microsoft.com
+    - "*.ipv6.microsoft.com"
+    - speedtest.cros.wr.pvp.net
+
+proxies:
+  - name: "⚡️A-hamedp71-5⚡️"
+    type: masque
+    server: 162.159.198.179
+    port: 1701
+    private-key: MHcCAQEEIF5SrTAduGnVhMLnZDUvOI4yeEUT2dNQ5VfHx/vKI/yjoAoGCCqGSM49AwEHoUQDQgAE5pNFCd/iyd3uyxn0/saW634pi5abKPd7xkUGHjBztr8T9LagWa0PJA8n1kiFhALixoMVQhzxrD5yOpDzJ7/h0g==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:81a2:8cdc:d09b:c450:9249
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: grok.com
+    network: h2
+
+  - name: "⚡️A-hamedp71-1⚡️"
+    type: masque
+    server: 162.159.198.134
+    port: 4443
+    private-key: MHcCAQEEIGXqHT0RlzMMBJM+mnCNDXet4uKe6upU/PzqnyGirtu6oAoGCCqGSM49AwEHoUQDQgAEM5z25WHeROvhpIs3YTesw0ieIvVFMTt40C5orNaRyYGD+/UUlV18eCe3MFfs8k5l7V8+sb196SOB4cGFEnaFvQ==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8c09:f7ec:dd00:5a24:1adb
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: chatgpt.com
+    network: h2
+
+  - name: "⚡️A-hamedp71-2⚡️"
+    type: masque
+    server: 162.159.198.217
+    port: 4500
+    private-key: MHcCAQEEIIpycakuVAIY9/Sd0Q7esRnpNUvnYkOnI1QNi8AKAMZ5oAoGCCqGSM49AwEHoUQDQgAEo+qQlQOqu7Ujm/Yev+iljeYFuMbPCeidbvOyQIHNQhtfZIqRdXmczVdfKHW/9GFJwpRrNNoFVlpqstSNIwPrnA==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8e4d:2cba:18a1:a281:8eac
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: chatgpt.com
+    network: h2
+
+  - name: "⚡️A-hamedp71-3⚡️"
+    type: masque
+    server: 162.159.198.184
+    port: 8443
+    private-key: MHcCAQEEIOLseNXNek3wwBTZ0aASeBQXEHQpQgCrHRazE2u0cyatoAoGCCqGSM49AwEHoUQDQgAEXhyqzWIk2x4K4oHuaifpy0jKRB3bw+rPuobsRE2b3U63sfhd4HaFnCkjZwUMp2aER8Jkod0A6nrBBdDdD4sGHw==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8c4d:a85a:5b53:33d8:4369
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: deepseek.com
+    network: h2
+
+  - name: "⚡️A-hamedp71-4⚡️"
+    type: masque
+    server: 162.159.198.243
+    port: 8095
+    private-key: MHcCAQEEIKjiYOv30tysYl+WtfTOcDIYEr0+eIZu/cz7OBuZHspPoAoGCCqGSM49AwEHoUQDQgAEH9JEqv9/sXhiXIx/2xmXldOKLDvuMkSX5QUdFqU9ElE34cSdxvMaR5SOTPQmHUJgevHqQn2Rc0hk7wSOjtZeqg==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8671:66cf:766a:ff6b:3fa1
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: chatgpt.com
+    network: h2
+
+  - name: 1 · Domain
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 3 · IPv6
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 4 · Domain
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 5 · IPv6
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 6 · IPv4
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 7 · IPv4
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "8 · Domain #2"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "9 · Domain #3"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 9218d077-aace-46f7-997f-c88f0860dcc7
+    packet-encoding: xudp
+    tls: true
+    servername: worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: 10 · Domain
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 11 · IPv6
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 12 · Domain
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 13 · IPv6
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 14 · IPv4
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: 15 · IPv4
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "16 · Domain #2"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: play.google.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "17 · Domain #3"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 892e960d-69f4-4028-8772-52383796522f
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-1
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: blog.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: blog.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-2
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: liggo.love
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: liggo.love
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-3
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: blog.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: blog.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-4
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: liggo.love
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: liggo.love
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-1
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: blog.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: blog.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-2
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: f0ac4fe7-db95-42a4-999b-a303b4094089
+    packet-encoding: xudp
+    tls: true
+    servername: liggo.love
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: liggo.love
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-5
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-6
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-7
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-8
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-3
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-4
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
+proxy-groups:
+  - name: "🌐 گلوبال"
+    type: select
+    include-all: true
+    proxies:
+      - "🚀 انتخاب خودکار (بهترین)"
+
+  - name: "🚀 انتخاب خودکار (بهترین)"
+    type: url-test
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    timeout: 5000
+    max-failed-times: 2
+    tolerance: 50
+    lazy: true
+    include-all: true
+
+rule-providers:
+  ir:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ir.txt"
+    path: "./ruleset/ir.txt"
+    interval: 86400
+  ir-cidr:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ircidr.txt"
+    path: "./ruleset/ir-cidr.txt"
+    interval: 86400
+  malware:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/malware.txt"
+    path: "./ruleset/malware.txt"
+    interval: 86400
+  phishing:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/phishing.txt"
+    path: "./ruleset/phishing.txt"
+    interval: 86400
+  cryptominers:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/cryptominers.txt"
+    path: "./ruleset/cryptominers.txt"
+    interval: 86400
+  ads:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ads.txt"
+    path: "./ruleset/ads.txt"
+    interval: 86400
+
+rules:
+  - RULE-SET,ir,DIRECT
+  - RULE-SET,ir-cidr,DIRECT
+  - RULE-SET,malware,REJECT
+  - RULE-SET,phishing,REJECT
+  - RULE-SET,cryptominers,REJECT
+  - RULE-SET,ads,REJECT
+  - MATCH,🌐 گلوبال
