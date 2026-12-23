@@ -52,6 +52,41 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
+  - name: "hp-71 IPv4"
+    type: masque
+    server: 162.159.198.215
+    port: 443
+    private-key: MHcCAQEEIH2AIraPzz3k0zawdhTemeNmzX28U5trm7T+8BGnrhZjoAoGCCqGSM49AwEHoUQDQgAEu5/OIl8Hvtq/gmti+kK+DCrVpHYW1+LcL4uclvK0CcaOKmCrlJqgN4uU23Z0LreH+qgxOufIG/FN01otHxBOXA==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8d22:f639:2916:3019:414c
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: www.cloudflare.com
+    network: h2
+
+  - name: "hp-71 IPv6"
+    type: masque
+    server: 2606:4700:103:0:7026:38ac:ec7d:23be
+    port: 4443
+    private-key: MHcCAQEEIH2AIraPzz3k0zawdhTemeNmzX28U5trm7T+8BGnrhZjoAoGCCqGSM49AwEHoUQDQgAEu5/OIl8Hvtq/gmti+kK+DCrVpHYW1+LcL4uclvK0CcaOKmCrlJqgN4uU23Z0LreH+qgxOufIG/FN01otHxBOXA==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8d22:f639:2916:3019:414c
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: www.cloudflare.com
+    network: h2
+
+
   - name: "⚡️A-hamedp71-5⚡️"
     type: masque
     server: 162.159.198.179
